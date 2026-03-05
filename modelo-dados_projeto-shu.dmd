@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="modelo-dados_projeto-shu" id="E9E25A29-8644-20B1-B793-9257A13F9E5A" version="3.5">
+<createdBy>theo_rallon</createdBy>
+<createdTime>2026-03-04 23:40:59 UTC</createdTime>
+<ownerDesignName>modelo-dados_projeto-shu</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>E9E25A29-8644-20B1-B793-9257A13F9E5A</designId>
+</OSDM_Design>

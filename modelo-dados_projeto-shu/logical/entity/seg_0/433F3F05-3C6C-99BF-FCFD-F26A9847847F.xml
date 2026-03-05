@@ -1,0 +1,84 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="433F3F05-3C6C-99BF-FCFD-F26A9847847F" name="TB_SHU_ALERGIA">
+<createdBy>theo_rallon</createdBy>
+<createdTime>2026-03-04 23:48:55 UTC</createdTime>
+<ownerDesignName>modelo-dados_projeto-shu</ownerDesignName>
+<engineerTo>
+<item key="889BE69D-309E-B8C1-1983-4F7EE8524671" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_alergia" id="771767E6-13D8-96A9-C657-8159D13711B9">
+<createdBy>theo_rallon</createdBy>
+<createdTime>2026-03-04 23:49:10 UTC</createdTime>
+<ownerDesignName>modelo-dados_projeto-shu</ownerDesignName>
+<engineerTo>
+<item key="889BE69D-309E-B8C1-1983-4F7EE8524671" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nm_alergia" id="056CDC78-38C4-0659-7F0F-CA423A2AF080">
+<createdBy>theo_rallon</createdBy>
+<createdTime>2026-03-04 23:49:17 UTC</createdTime>
+<ownerDesignName>modelo-dados_projeto-shu</ownerDesignName>
+<engineerTo>
+<item key="889BE69D-309E-B8C1-1983-4F7EE8524671" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30</dataTypeSize>
+<ownDataTypeParameters>30,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="tp_alergia" id="C68FF7A1-E69C-D9AA-28EB-9C616AA8572C">
+<createdBy>theo_rallon</createdBy>
+<createdTime>2026-03-04 23:50:10 UTC</createdTime>
+<ownerDesignName>modelo-dados_projeto-shu</ownerDesignName>
+<engineerTo>
+<item key="889BE69D-309E-B8C1-1983-4F7EE8524671" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30</dataTypeSize>
+<ownDataTypeParameters>30,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nv_gravidade" id="6E014ACE-AB63-A871-4EAD-5E22694301DC">
+<createdBy>theo_rallon</createdBy>
+<createdTime>2026-03-04 23:50:40 UTC</createdTime>
+<ownerDesignName>modelo-dados_projeto-shu</ownerDesignName>
+<engineerTo>
+<item key="889BE69D-309E-B8C1-1983-4F7EE8524671" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>1</dataTypeSize>
+<ownDataTypeParameters>1,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="70D179E1-70EA-2B44-50C9-F0089DB008A9" name="TB_SHU_ALERGIA PK">
+<createdBy>theo_rallon</createdBy>
+<createdTime>2026-03-04 23:49:54 UTC</createdTime>
+<ownerDesignName>modelo-dados_projeto-shu</ownerDesignName>
+<engineerTo>
+<item key="889BE69D-309E-B8C1-1983-4F7EE8524671" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>771767E6-13D8-96A9-C657-8159D13711B9</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

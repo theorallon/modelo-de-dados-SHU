@@ -1,0 +1,62 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="EF2D8446-FB7E-B502-B6C4-24C59871542D" name="TB_A_PACIENTE_ALERGIA">
+<createdBy>theo_rallon</createdBy>
+<createdTime>2026-03-04 23:51:27 UTC</createdTime>
+<ownerDesignName>modelo-dados_projeto-shu</ownerDesignName>
+<engineerTo>
+<item key="889BE69D-309E-B8C1-1983-4F7EE8524671" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_paciente" id="1519E5C8-6281-EDCF-E851-B94FF2666174">
+<createdBy>theo_rallon</createdBy>
+<createdTime>2026-03-04 23:52:48 UTC</createdTime>
+<generatorID>E14143CF-8C1C-4EAD-E05C-8C1FDB51C885</generatorID>
+<ownerDesignName>modelo-dados_projeto-shu</ownerDesignName>
+<engineerTo>
+<item key="889BE69D-309E-B8C1-1983-4F7EE8524671" value="true"/>
+</engineerTo>
+<referedAttribute>4575DC46-9FDE-2113-BA47-558533EB3F4C</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_alergia" id="60344DB1-CEF5-3C91-628B-0B419D2F2D74">
+<createdBy>theo_rallon</createdBy>
+<createdTime>2026-03-04 23:52:44 UTC</createdTime>
+<generatorID>1C472BB3-6131-11B8-A6B6-174E2CDF8D5F</generatorID>
+<ownerDesignName>modelo-dados_projeto-shu</ownerDesignName>
+<engineerTo>
+<item key="889BE69D-309E-B8C1-1983-4F7EE8524671" value="true"/>
+</engineerTo>
+<referedAttribute>771767E6-13D8-96A9-C657-8159D13711B9</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="2B1470BC-B446-4361-35EE-A3E6A7102555" name="TB_A_PACIENTE_ALERGIA PK">
+<createdBy>theo_rallon</createdBy>
+<createdTime>2026-03-04 23:52:44 UTC</createdTime>
+<ownerDesignName>modelo-dados_projeto-shu</ownerDesignName>
+<engineerTo>
+<item key="889BE69D-309E-B8C1-1983-4F7EE8524671" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>60344DB1-CEF5-3C91-628B-0B419D2F2D74</attributeRef>
+<attributeRef>1519E5C8-6281-EDCF-E851-B94FF2666174</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>
