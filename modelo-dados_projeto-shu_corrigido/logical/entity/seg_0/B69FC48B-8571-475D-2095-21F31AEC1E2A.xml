@@ -1,0 +1,62 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="B69FC48B-8571-475D-2095-21F31AEC1E2A" name="TB_A_RECEITA_MEDICAMENTO">
+<createdBy>theo_rallon</createdBy>
+<createdTime>2026-03-09 22:09:59 UTC</createdTime>
+<ownerDesignName>modelo-dados_projeto-shu_corrigido</ownerDesignName>
+<engineerTo>
+<item key="889BE69D-309E-B8C1-1983-4F7EE8524671" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_receita" id="E156EBE3-47F7-A268-045B-62F7E2EF33A3">
+<createdBy>theo_rallon</createdBy>
+<createdTime>2026-03-09 22:10:51 UTC</createdTime>
+<generatorID>05590F88-5054-7364-C3DA-8F6963CC47A4</generatorID>
+<ownerDesignName>modelo-dados_projeto-shu_corrigido</ownerDesignName>
+<engineerTo>
+<item key="889BE69D-309E-B8C1-1983-4F7EE8524671" value="true"/>
+</engineerTo>
+<referedAttribute>D0C005CE-CFE0-A05F-60D3-657FFF631D4C</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_medicamento" id="A8E2246A-9C33-6566-FB8E-D68A23C51C1F">
+<createdBy>theo_rallon</createdBy>
+<createdTime>2026-03-09 22:10:55 UTC</createdTime>
+<generatorID>C5CF7CA7-C0BE-4328-DC74-68C8104470D6</generatorID>
+<ownerDesignName>modelo-dados_projeto-shu_corrigido</ownerDesignName>
+<engineerTo>
+<item key="889BE69D-309E-B8C1-1983-4F7EE8524671" value="true"/>
+</engineerTo>
+<referedAttribute>68D075F2-EC60-B670-D202-E0E9FD330989</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="26F26B61-56C5-B0E4-F2A5-08A54B6D491E" name="TB_A_RECEITA_MEDICAMENTO PK">
+<createdBy>theo_rallon</createdBy>
+<createdTime>2026-03-09 22:10:51 UTC</createdTime>
+<ownerDesignName>modelo-dados_projeto-shu_corrigido</ownerDesignName>
+<engineerTo>
+<item key="889BE69D-309E-B8C1-1983-4F7EE8524671" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>E156EBE3-47F7-A268-045B-62F7E2EF33A3</attributeRef>
+<attributeRef>A8E2246A-9C33-6566-FB8E-D68A23C51C1F</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

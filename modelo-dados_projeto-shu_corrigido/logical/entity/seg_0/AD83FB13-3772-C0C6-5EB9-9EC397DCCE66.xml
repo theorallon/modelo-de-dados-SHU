@@ -1,0 +1,83 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="AD83FB13-3772-C0C6-5EB9-9EC397DCCE66" name="TB_SHU_CONSULTORIO">
+<createdBy>theo_rallon</createdBy>
+<createdTime>2026-03-09 22:15:17 UTC</createdTime>
+<ownerDesignName>modelo-dados_projeto-shu_corrigido</ownerDesignName>
+<engineerTo>
+<item key="889BE69D-309E-B8C1-1983-4F7EE8524671" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_consultorio" id="AFC5A771-FBAF-A8B4-7D34-05450BB7BF08">
+<createdBy>theo_rallon</createdBy>
+<createdTime>2026-03-09 22:15:27 UTC</createdTime>
+<ownerDesignName>modelo-dados_projeto-shu_corrigido</ownerDesignName>
+<engineerTo>
+<item key="889BE69D-309E-B8C1-1983-4F7EE8524671" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="cd_consultorio" id="B883C6CB-1A25-9E0C-8888-F1B7EAD890D8">
+<createdBy>theo_rallon</createdBy>
+<createdTime>2026-03-09 22:15:35 UTC</createdTime>
+<ownerDesignName>modelo-dados_projeto-shu_corrigido</ownerDesignName>
+<engineerTo>
+<item key="889BE69D-309E-B8C1-1983-4F7EE8524671" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="tp_especializacao" id="538B1171-390C-6DD1-FEC2-E7BD6CD2F072">
+<createdBy>theo_rallon</createdBy>
+<createdTime>2026-03-09 22:17:00 UTC</createdTime>
+<ownerDesignName>modelo-dados_projeto-shu_corrigido</ownerDesignName>
+<engineerTo>
+<item key="889BE69D-309E-B8C1-1983-4F7EE8524671" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30</dataTypeSize>
+<ownDataTypeParameters>30,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="ds_consultorio" id="4FAF10DF-E3FC-B199-5D2D-C4271D4827D7">
+<createdBy>theo_rallon</createdBy>
+<createdTime>2026-03-09 22:17:35 UTC</createdTime>
+<ownerDesignName>modelo-dados_projeto-shu_corrigido</ownerDesignName>
+<engineerTo>
+<item key="889BE69D-309E-B8C1-1983-4F7EE8524671" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="8C6ACFB8-A5D4-4437-6180-700D1880B6BF" name="TB_SHU_CONSULTORIO PK">
+<createdBy>theo_rallon</createdBy>
+<createdTime>2026-03-09 22:18:04 UTC</createdTime>
+<ownerDesignName>modelo-dados_projeto-shu_corrigido</ownerDesignName>
+<engineerTo>
+<item key="889BE69D-309E-B8C1-1983-4F7EE8524671" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>AFC5A771-FBAF-A8B4-7D34-05450BB7BF08</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

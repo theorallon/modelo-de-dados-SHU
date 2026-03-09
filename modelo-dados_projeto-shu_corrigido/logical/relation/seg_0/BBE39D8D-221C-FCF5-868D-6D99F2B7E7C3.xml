@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Relation_21" directorySegmentName="seg_0" id="BBE39D8D-221C-FCF5-868D-6D99F2B7E7C3">
+<createdBy>theo_rallon</createdBy>
+<createdTime>2026-03-09 23:24:54 UTC</createdTime>
+<ownerDesignName>modelo-dados_projeto-shu_corrigido</ownerDesignName>
+<engineerTo>
+<item key="889BE69D-309E-B8C1-1983-4F7EE8524671" value="true"/>
+</engineerTo>
+<sourcePk>6F2259FB-7829-27C1-D733-4D4B94B17725</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>1D15B9B3-60BD-0F00-EE40-A22964A92A25</sourceEntity>
+<targetCardinalityString>1</targetCardinalityString>
+<targetEntity>155B9522-CFEF-E3AB-7A1A-74F4BC6A7A7F</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

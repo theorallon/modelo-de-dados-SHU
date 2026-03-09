@@ -1,0 +1,137 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="155B9522-CFEF-E3AB-7A1A-74F4BC6A7A7F" name="TB_SHU_CONSULTA">
+<createdBy>theo_rallon</createdBy>
+<createdTime>2026-03-05 00:17:33 UTC</createdTime>
+<ownerDesignName>modelo-dados_projeto-shu_corrigido</ownerDesignName>
+<engineerTo>
+<item key="889BE69D-309E-B8C1-1983-4F7EE8524671" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_consulta" id="E1283AAE-0D42-630B-7DA6-C8E011B10D1F">
+<createdBy>theo_rallon</createdBy>
+<createdTime>2026-03-05 00:17:45 UTC</createdTime>
+<ownerDesignName>modelo-dados_projeto-shu_corrigido</ownerDesignName>
+<engineerTo>
+<item key="889BE69D-309E-B8C1-1983-4F7EE8524671" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="tp_consulta" id="5CA21A1C-0450-03BE-FF99-8B305C3A3EE5">
+<createdBy>theo_rallon</createdBy>
+<createdTime>2026-03-05 00:18:03 UTC</createdTime>
+<ownerDesignName>modelo-dados_projeto-shu_corrigido</ownerDesignName>
+<engineerTo>
+<item key="889BE69D-309E-B8C1-1983-4F7EE8524671" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>1</dataTypeSize>
+<ownDataTypeParameters>1,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_medico" id="C336FD57-6891-6AEA-0097-075ED67AF3BD">
+<createdBy>theo_rallon</createdBy>
+<createdTime>2026-03-05 00:20:42 UTC</createdTime>
+<generatorID>AED931CC-2674-E412-88DD-B4DEAF055CE2</generatorID>
+<ownerDesignName>modelo-dados_projeto-shu_corrigido</ownerDesignName>
+<engineerTo>
+<item key="889BE69D-309E-B8C1-1983-4F7EE8524671" value="true"/>
+</engineerTo>
+<referedAttribute>B9223985-8D7D-1EDE-83A0-E58FA950DD5C</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="tx_observacao" id="8D6B020C-79B8-161D-AA63-38DB39152F2A">
+<createdBy>theo_rallon</createdBy>
+<createdTime>2026-03-09 22:12:27 UTC</createdTime>
+<ownerDesignName>modelo-dados_projeto-shu_corrigido</ownerDesignName>
+<engineerTo>
+<item key="889BE69D-309E-B8C1-1983-4F7EE8524671" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="dt_consulta" id="07B310EC-A1E8-4F6D-71C1-F135E5630A3E">
+<createdBy>theo_rallon</createdBy>
+<createdTime>2026-03-09 22:12:41 UTC</createdTime>
+<ownerDesignName>modelo-dados_projeto-shu_corrigido</ownerDesignName>
+<engineerTo>
+<item key="889BE69D-309E-B8C1-1983-4F7EE8524671" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="st_consulta" id="F8B6947D-C8BA-3FF5-17B1-769B341C5384">
+<createdBy>theo_rallon</createdBy>
+<createdTime>2026-03-09 22:13:08 UTC</createdTime>
+<ownerDesignName>modelo-dados_projeto-shu_corrigido</ownerDesignName>
+<engineerTo>
+<item key="889BE69D-309E-B8C1-1983-4F7EE8524671" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>1</dataTypeSize>
+<ownDataTypeParameters>1,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_paciente" id="681B371F-4573-574F-226A-2A08DF10574F">
+<createdBy>theo_rallon</createdBy>
+<createdTime>2026-03-09 22:30:11 UTC</createdTime>
+<generatorID>2872D769-5019-16EA-B2F9-66D72FDE0007</generatorID>
+<ownerDesignName>modelo-dados_projeto-shu_corrigido</ownerDesignName>
+<engineerTo>
+<item key="889BE69D-309E-B8C1-1983-4F7EE8524671" value="true"/>
+</engineerTo>
+<referedAttribute>4575DC46-9FDE-2113-BA47-558533EB3F4C</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_triagem" id="0E3D3CCE-5FE9-B233-350E-7775CA5557C1">
+<createdBy>theo_rallon</createdBy>
+<createdTime>2026-03-09 23:24:54 UTC</createdTime>
+<generatorID>BBE39D8D-221C-FCF5-868D-6D99F2B7E7C3</generatorID>
+<ownerDesignName>modelo-dados_projeto-shu_corrigido</ownerDesignName>
+<engineerTo>
+<item key="889BE69D-309E-B8C1-1983-4F7EE8524671" value="true"/>
+</engineerTo>
+<referedAttribute>DE14462F-C9B4-7FCE-ED77-3CA800573495</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="156C9E87-8DCE-A40B-AF68-CD8024A8A903" name="TB_SHU_CONSULTA PK">
+<createdBy>theo_rallon</createdBy>
+<createdTime>2026-03-05 00:18:01 UTC</createdTime>
+<ownerDesignName>modelo-dados_projeto-shu_corrigido</ownerDesignName>
+<engineerTo>
+<item key="889BE69D-309E-B8C1-1983-4F7EE8524671" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>E1283AAE-0D42-630B-7DA6-C8E011B10D1F</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>
