@@ -1,0 +1,83 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="F2A4B8EC-31C1-81B3-4FA5-8403C4399E54" name="TB_SHU_MEDICO">
+<createdBy>theo_rallon</createdBy>
+<createdTime>2026-03-05 00:14:15 UTC</createdTime>
+<ownerDesignName>modelo-dados_projeto-shu_completo</ownerDesignName>
+<engineerTo>
+<item key="889BE69D-309E-B8C1-1983-4F7EE8524671" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_medico" id="B9223985-8D7D-1EDE-83A0-E58FA950DD5C">
+<createdBy>theo_rallon</createdBy>
+<createdTime>2026-03-05 00:14:30 UTC</createdTime>
+<ownerDesignName>modelo-dados_projeto-shu_completo</ownerDesignName>
+<engineerTo>
+<item key="889BE69D-309E-B8C1-1983-4F7EE8524671" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nm_medico" id="1F83463F-5B91-980B-BC64-D45C0188F4F6">
+<createdBy>theo_rallon</createdBy>
+<createdTime>2026-03-05 00:14:49 UTC</createdTime>
+<ownerDesignName>modelo-dados_projeto-shu_completo</ownerDesignName>
+<engineerTo>
+<item key="889BE69D-309E-B8C1-1983-4F7EE8524671" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>60</dataTypeSize>
+<ownDataTypeParameters>60,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="dt_nascimento" id="82446615-7C93-8027-E31E-D24AEAB54386">
+<createdBy>theo_rallon</createdBy>
+<createdTime>2026-03-05 00:16:24 UTC</createdTime>
+<ownerDesignName>modelo-dados_projeto-shu_completo</ownerDesignName>
+<engineerTo>
+<item key="889BE69D-309E-B8C1-1983-4F7EE8524671" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="st_especializacao" id="A7507EFE-C33A-05C6-74D9-62374C84AB2B">
+<createdBy>theo_rallon</createdBy>
+<createdTime>2026-03-05 00:27:23 UTC</createdTime>
+<ownerDesignName>modelo-dados_projeto-shu_completo</ownerDesignName>
+<engineerTo>
+<item key="889BE69D-309E-B8C1-1983-4F7EE8524671" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30</dataTypeSize>
+<ownDataTypeParameters>30,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="46E61F4A-A5B4-2F1F-E780-714579EDFBD6" name="TB_SHU_MEDICO PK">
+<createdBy>theo_rallon</createdBy>
+<createdTime>2026-03-05 00:14:48 UTC</createdTime>
+<ownerDesignName>modelo-dados_projeto-shu_completo</ownerDesignName>
+<engineerTo>
+<item key="889BE69D-309E-B8C1-1983-4F7EE8524671" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>B9223985-8D7D-1EDE-83A0-E58FA950DD5C</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

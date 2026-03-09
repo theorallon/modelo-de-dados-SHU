@@ -1,0 +1,98 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="8577E1C8-37DE-71CE-3DE5-DA7A38EBAF9B" name="TB_A_MEDICO_CONSULTORIO">
+<createdBy>theo_rallon</createdBy>
+<createdTime>2026-03-09 22:18:12 UTC</createdTime>
+<ownerDesignName>modelo-dados_projeto-shu_completo</ownerDesignName>
+<engineerTo>
+<item key="889BE69D-309E-B8C1-1983-4F7EE8524671" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_medico" id="593CAA02-5039-C807-A47B-433748E7383D">
+<createdBy>theo_rallon</createdBy>
+<createdTime>2026-03-09 22:18:26 UTC</createdTime>
+<generatorID>5D16987B-A4AD-47AE-9FB0-58CA6947758A</generatorID>
+<ownerDesignName>modelo-dados_projeto-shu_completo</ownerDesignName>
+<engineerTo>
+<item key="889BE69D-309E-B8C1-1983-4F7EE8524671" value="true"/>
+</engineerTo>
+<referedAttribute>B9223985-8D7D-1EDE-83A0-E58FA950DD5C</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_consultorio" id="952E9DDE-317D-EFA9-FB10-23DBFED612E0">
+<createdBy>theo_rallon</createdBy>
+<createdTime>2026-03-09 22:18:31 UTC</createdTime>
+<generatorID>BC140C04-011D-2004-8A27-78C131D5BF3D</generatorID>
+<ownerDesignName>modelo-dados_projeto-shu_completo</ownerDesignName>
+<engineerTo>
+<item key="889BE69D-309E-B8C1-1983-4F7EE8524671" value="true"/>
+</engineerTo>
+<referedAttribute>AFC5A771-FBAF-A8B4-7D34-05450BB7BF08</referedAttribute>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="dt_entrada" id="FEF3655E-91CB-99AB-6677-7010425EAAF8">
+<createdBy>theo_rallon</createdBy>
+<createdTime>2026-03-09 22:19:06 UTC</createdTime>
+<ownerDesignName>modelo-dados_projeto-shu_completo</ownerDesignName>
+<engineerTo>
+<item key="889BE69D-309E-B8C1-1983-4F7EE8524671" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT008</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="dt_saida" id="CBEF54F1-3125-0A8B-9190-0812F733EEB2">
+<createdBy>theo_rallon</createdBy>
+<createdTime>2026-03-09 22:19:23 UTC</createdTime>
+<ownerDesignName>modelo-dados_projeto-shu_completo</ownerDesignName>
+<engineerTo>
+<item key="889BE69D-309E-B8C1-1983-4F7EE8524671" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT008</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="tp_periodo" id="07B2ADB4-DDC0-453B-A410-2A5AEB8A7146">
+<createdBy>theo_rallon</createdBy>
+<createdTime>2026-03-09 22:19:34 UTC</createdTime>
+<ownerDesignName>modelo-dados_projeto-shu_completo</ownerDesignName>
+<engineerTo>
+<item key="889BE69D-309E-B8C1-1983-4F7EE8524671" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>1</dataTypeSize>
+<ownDataTypeParameters>1,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="0EB78980-76D8-AA84-04F1-592423ECBCFB" name="TB_A_MEDICO_CONSULTORIO PK">
+<createdBy>theo_rallon</createdBy>
+<createdTime>2026-03-09 22:18:26 UTC</createdTime>
+<ownerDesignName>modelo-dados_projeto-shu_completo</ownerDesignName>
+<engineerTo>
+<item key="889BE69D-309E-B8C1-1983-4F7EE8524671" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>593CAA02-5039-C807-A47B-433748E7383D</attributeRef>
+<attributeRef>952E9DDE-317D-EFA9-FB10-23DBFED612E0</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

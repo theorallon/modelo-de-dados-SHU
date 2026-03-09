@@ -1,0 +1,203 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="1D15B9B3-60BD-0F00-EE40-A22964A92A25" name="TB_SHU_TRIAGEM">
+<createdBy>theo_rallon</createdBy>
+<createdTime>2026-03-04 23:54:20 UTC</createdTime>
+<ownerDesignName>modelo-dados_projeto-shu_completo</ownerDesignName>
+<engineerTo>
+<item key="889BE69D-309E-B8C1-1983-4F7EE8524671" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_triagem" id="DE14462F-C9B4-7FCE-ED77-3CA800573495">
+<createdBy>theo_rallon</createdBy>
+<createdTime>2026-03-04 23:54:42 UTC</createdTime>
+<ownerDesignName>modelo-dados_projeto-shu_completo</ownerDesignName>
+<engineerTo>
+<item key="889BE69D-309E-B8C1-1983-4F7EE8524671" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="st_queixa" id="58EF84BE-3BB8-1446-6690-1979EB4573C5">
+<createdBy>theo_rallon</createdBy>
+<createdTime>2026-03-04 23:55:39 UTC</createdTime>
+<ownerDesignName>modelo-dados_projeto-shu_completo</ownerDesignName>
+<engineerTo>
+<item key="889BE69D-309E-B8C1-1983-4F7EE8524671" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>200</dataTypeSize>
+<ownDataTypeParameters>200,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nr_peso" id="26DB2E5F-D129-4E48-3A81-F3B674073424">
+<createdBy>theo_rallon</createdBy>
+<createdTime>2026-03-04 23:55:56 UTC</createdTime>
+<ownerDesignName>modelo-dados_projeto-shu_completo</ownerDesignName>
+<engineerTo>
+<item key="889BE69D-309E-B8C1-1983-4F7EE8524671" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT026</logicalDatatype>
+<dataTypePrecision>5</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,5,2</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nr_altura" id="1702500C-C485-B5A0-7F00-FBBE9BC17D55">
+<createdBy>theo_rallon</createdBy>
+<createdTime>2026-03-04 23:56:48 UTC</createdTime>
+<ownerDesignName>modelo-dados_projeto-shu_completo</ownerDesignName>
+<engineerTo>
+<item key="889BE69D-309E-B8C1-1983-4F7EE8524671" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nr_precao_arterial" id="7BE57578-3BF8-1072-50DA-687E5C28BDE0">
+<createdBy>theo_rallon</createdBy>
+<createdTime>2026-03-04 23:57:19 UTC</createdTime>
+<ownerDesignName>modelo-dados_projeto-shu_completo</ownerDesignName>
+<engineerTo>
+<item key="889BE69D-309E-B8C1-1983-4F7EE8524671" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>8</dataTypeSize>
+<ownDataTypeParameters>8,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nr_frequencia_cardiaca" id="E231B099-AB22-5D78-599E-750FC4F2F738">
+<createdBy>theo_rallon</createdBy>
+<createdTime>2026-03-04 23:58:58 UTC</createdTime>
+<ownerDesignName>modelo-dados_projeto-shu_completo</ownerDesignName>
+<engineerTo>
+<item key="889BE69D-309E-B8C1-1983-4F7EE8524671" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nr_frequencia_respiratoria" id="D12FA579-202F-65D5-AF79-4FD4192B298B">
+<createdBy>theo_rallon</createdBy>
+<createdTime>2026-03-04 23:59:30 UTC</createdTime>
+<ownerDesignName>modelo-dados_projeto-shu_completo</ownerDesignName>
+<engineerTo>
+<item key="889BE69D-309E-B8C1-1983-4F7EE8524671" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nr_temperatura_corporal" id="F03C70EA-8BB8-9833-C71A-A56810BB0229">
+<createdBy>theo_rallon</createdBy>
+<createdTime>2026-03-05 00:00:09 UTC</createdTime>
+<ownerDesignName>modelo-dados_projeto-shu_completo</ownerDesignName>
+<engineerTo>
+<item key="889BE69D-309E-B8C1-1983-4F7EE8524671" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT026</logicalDatatype>
+<dataTypePrecision>3</dataTypePrecision>
+<dataTypeScale>1</dataTypeScale>
+<ownDataTypeParameters>,3,1</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nr_prioridade" id="3C697B45-3D22-C352-1246-F94167E702B6">
+<createdBy>theo_rallon</createdBy>
+<createdTime>2026-03-05 00:01:51 UTC</createdTime>
+<ownerDesignName>modelo-dados_projeto-shu_completo</ownerDesignName>
+<engineerTo>
+<item key="889BE69D-309E-B8C1-1983-4F7EE8524671" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>1</dataTypeSize>
+<ownDataTypeParameters>1,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_consulta" id="7ABD6443-C175-2F3F-E24E-489CFC234F9C">
+<createdBy>theo_rallon</createdBy>
+<createdTime>2026-03-05 00:25:05 UTC</createdTime>
+<generatorID>17B2EB57-7794-3E07-D0B5-473BC053E2CC</generatorID>
+<ownerDesignName>modelo-dados_projeto-shu_completo</ownerDesignName>
+<engineerTo>
+<item key="889BE69D-309E-B8C1-1983-4F7EE8524671" value="true"/>
+</engineerTo>
+<referedAttribute>E1283AAE-0D42-630B-7DA6-C8E011B10D1F</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_paciente" id="917B5A3A-144C-F1ED-4B87-E18691764AEF">
+<createdBy>theo_rallon</createdBy>
+<createdTime>2026-03-05 00:38:37 UTC</createdTime>
+<generatorID>AA3D3677-85D5-00F5-22AA-CE242CE1C8E2</generatorID>
+<ownerDesignName>modelo-dados_projeto-shu_completo</ownerDesignName>
+<engineerTo>
+<item key="889BE69D-309E-B8C1-1983-4F7EE8524671" value="true"/>
+</engineerTo>
+<referedAttribute>4575DC46-9FDE-2113-BA47-558533EB3F4C</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_enfermeiro" id="17D1608F-3D41-D385-B32C-CA6F39424918">
+<createdBy>theo_rallon</createdBy>
+<createdTime>2026-03-05 00:38:50 UTC</createdTime>
+<generatorID>B313AA46-C762-A92B-CF93-745886C8C182</generatorID>
+<ownerDesignName>modelo-dados_projeto-shu_completo</ownerDesignName>
+<engineerTo>
+<item key="889BE69D-309E-B8C1-1983-4F7EE8524671" value="true"/>
+</engineerTo>
+<referedAttribute>4E7E78BD-9E5C-0C66-D741-CD16EF7C56CC</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="dt_triagem" id="2935B499-3A6E-A380-9BAC-43DAE56AC082">
+<createdBy>theo_rallon</createdBy>
+<createdTime>2026-03-09 22:13:53 UTC</createdTime>
+<ownerDesignName>modelo-dados_projeto-shu_completo</ownerDesignName>
+<engineerTo>
+<item key="889BE69D-309E-B8C1-1983-4F7EE8524671" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT008</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="6F2259FB-7829-27C1-D733-4D4B94B17725" name="TB_SHU_TRIAGEM PK">
+<createdBy>theo_rallon</createdBy>
+<createdTime>2026-03-04 23:55:38 UTC</createdTime>
+<ownerDesignName>modelo-dados_projeto-shu_completo</ownerDesignName>
+<engineerTo>
+<item key="889BE69D-309E-B8C1-1983-4F7EE8524671" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>DE14462F-C9B4-7FCE-ED77-3CA800573495</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

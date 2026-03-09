@@ -1,0 +1,62 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="8236DAA8-2AED-E53A-82F3-2F966C124E38" name="TB_A_MEDICO_CIRURGIA">
+<createdBy>theo_rallon</createdBy>
+<createdTime>2026-03-09 22:05:34 UTC</createdTime>
+<ownerDesignName>modelo-dados_projeto-shu_completo</ownerDesignName>
+<engineerTo>
+<item key="889BE69D-309E-B8C1-1983-4F7EE8524671" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_medico" id="88EB53E4-5F89-31A7-0CD3-EEBEFD1A5975">
+<createdBy>theo_rallon</createdBy>
+<createdTime>2026-03-09 22:06:12 UTC</createdTime>
+<generatorID>76B09F4F-4B24-9519-2F80-579BEC4CB6EF</generatorID>
+<ownerDesignName>modelo-dados_projeto-shu_completo</ownerDesignName>
+<engineerTo>
+<item key="889BE69D-309E-B8C1-1983-4F7EE8524671" value="true"/>
+</engineerTo>
+<referedAttribute>B9223985-8D7D-1EDE-83A0-E58FA950DD5C</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_cirurgia" id="BA1178A3-F3AE-E109-62E9-8BD9349913F8">
+<createdBy>theo_rallon</createdBy>
+<createdTime>2026-03-09 22:06:21 UTC</createdTime>
+<generatorID>94F2D8A9-7AC5-48BC-1E54-64DBBAAAF713</generatorID>
+<ownerDesignName>modelo-dados_projeto-shu_completo</ownerDesignName>
+<engineerTo>
+<item key="889BE69D-309E-B8C1-1983-4F7EE8524671" value="true"/>
+</engineerTo>
+<referedAttribute>259434D1-B61D-610D-AE19-647D91550FAA</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="F54DF114-3292-6DFA-C0F8-D795132994DF" name="TB_A_MEDICO_CIRURGIA PK">
+<createdBy>theo_rallon</createdBy>
+<createdTime>2026-03-09 22:06:12 UTC</createdTime>
+<ownerDesignName>modelo-dados_projeto-shu_completo</ownerDesignName>
+<engineerTo>
+<item key="889BE69D-309E-B8C1-1983-4F7EE8524671" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>88EB53E4-5F89-31A7-0CD3-EEBEFD1A5975</attributeRef>
+<attributeRef>BA1178A3-F3AE-E109-62E9-8BD9349913F8</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>
